@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Business Name</title>
+  <style>
+    body { margin: 0; font-family: 'Segoe UI', sans-serif; line-height: 1.6; }
+    header { background: #004080; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    nav a { color: white; margin: 0 1rem; text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+
+    .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('business-bg.jpg') center/cover no-repeat; color: white; text-align: center; padding: 6rem 2rem; }
+    .hero h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+    .btn { background: #ff6600; color: white; padding: 0.8rem 1.5rem; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; transition: background 0.3s ease; }
+    .btn:hover { background: #e65c00; }
+
+    section { padding: 4rem 2rem; max-width: 1100px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 2rem; }
+
+    .services { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; }
+    .service { flex: 1 1 300px; background: #f9f9f9; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+    .service:hover { transform: translateY(-5px); }
+    .service h3 { margin-top: 0; color: #004080; }
+
+    .contact { text-align: center; }
+    .contact p { margin: 0.5rem 0; }
+
+    footer { background: #004080; color: white; text-align: center; padding: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Business</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Empowering Your Success</h2>
+    <p>We deliver innovative solutions to help your business thrive.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are a forward-thinking company committed to providing top-notch services in [your industry]. Our mission is to help clients achieve sustainable growth through innovation and excellence.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Consulting</h3>
+        <p>Expert advice tailored to your business needs.</p>
+      </div>
+      <div class="service">
+        <h3>Technology Solutions</h3>
+        <p>Cutting-edge tools to streamline operations.</p>
+      </div>
+      <div class="service">
+        <h3>Training & Support</h3>
+        <p>Empowering your team with skills and guidance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@yourbusiness.com</p>
+    <p>Phone: +256 700 000 000</p>
+    <p>Address: Kampala, Uganda</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Your Business Name. All rights reserved.</p>
+  </footer>
+</body>
+</html>
